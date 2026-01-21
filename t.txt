@@ -1,0 +1,79 @@
+class Myhome extends StatelessWidget {
+  const Myhome({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        backgroundColor: const Color.fromARGB(255, 163, 170, 223),
+        title: const Text('My Home Page'),
+        centerTitle: true,
+ actions: [
+          PopupMenuButton(
+            icon: Icon( Icons.more_vert_sharp), 
+            itemBuilder: (_) => [
+              const PopupMenuItem(
+                child: Text('tout les taches'),
+               
+              ),
+               PopupMenuItem(
+                child: Text('taches non realisees'),
+            
+              ),
+               PopupMenuItem(
+                child: Text('taches realisees'),
+              
+              ),
+               PopupMenuItem(
+                child: Text('les taches restantes'),
+              
+              ),
+            ],
+          ),
+ ],
+      ),
+      
+      drawer: Drawer(
+        child: Column(
+          children: [
+            AppBar(
+              title: const Text('Accessoires'),
+             
+            ),
+            ListTile(
+              leading: const Icon(Icons.calendar_today),
+              title: const Text('Calendrier'),
+              onTap: () {
+                
+              },
+            ),
+            Divider(
+         thickness: 3,
+            ),
+            ListTile(
+              leading: const Icon(Icons.calculate),
+              title: const Text('calculatrice'),
+              onTap: () {
+              
+              },
+            ),
+            Divider(height: 20,
+            thickness: 3,
+            ),
+            ListTile(
+              leading: const Icon(Icons.format_paint),
+              title: const Text('paint'),
+              onTap: () {
+                
+              },
+            ),
+            Divider(height: 20,
+            thickness: 3,)
+
+        ],),
+        
+      ),
+      
+    );
+  }
+}
